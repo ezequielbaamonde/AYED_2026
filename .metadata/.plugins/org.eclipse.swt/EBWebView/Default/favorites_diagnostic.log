@@ -255,3 +255,23 @@
 2026-11-03 20:03:31.003: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-03 20:03:31.003: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-03 20:32:21.078: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 13:47:30.538: [INFO] CurrentProfilePath: C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 13:47:30.538: [INFO] Profiles total count: 1
+2026-11-26 13:47:30.538: [INFO] Profile: name=Perfil 1 path=C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-03T20:17:52.954Z
+2026-11-26 13:47:30.538: [INFO] LastUsedProfileDir: C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 13:47:30.538: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-03T20:17:52.954Z
+2026-11-26 13:47:30.538: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 13:47:30.538: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 13:47:30.538: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 13:47:30.538: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 13:47:45.230: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 14:01:52.791: [INFO] CurrentProfilePath: C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 14:01:52.791: [INFO] Profiles total count: 1
+2026-11-26 14:01:52.791: [INFO] Profile: name=Perfil 1 path=C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-03T20:17:52.954Z
+2026-11-26 14:01:52.791: [INFO] LastUsedProfileDir: C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 14:01:52.791: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\Ezequiel Baamonde\Desktop\UNLP\2do AÑO\AYED\WorkSpace2026\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-03T20:17:52.954Z
+2026-11-26 14:01:52.791: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 14:01:52.791: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 14:01:52.791: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 14:01:52.791: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 16:48:31.708: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
